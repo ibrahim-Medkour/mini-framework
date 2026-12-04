@@ -6,10 +6,12 @@
         "**/.jj": true,
         "**/.DS_Store": true,
         "**/Thumbs.db": true,
-        "projet-films": true
+        ".vscode": true,
+        "README.md": true
     },
     "hide-files.files": [
-        "projet-films"
+        ".vscode",
+        "README.md"
     ],
     "sqltools.connections": [
         {
